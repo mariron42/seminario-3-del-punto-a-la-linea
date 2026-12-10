@@ -11,7 +11,7 @@ Presentación de avance de trabajo terminal (Seminario 3) de **Marcel Herrera Re
 |---|---|
 | En el navegador, con animaciones | https://mariron42.github.io/seminario-3-del-punto-a-la-linea/ |
 | PDF | [seminario_3.pdf](seminario_3.pdf) |
-| PowerPoint (con notas del orador) | [seminario_3.pptx](seminario_3.pptx) |
+| PowerPoint (versión anterior de 13 láminas, con notas del orador) | [seminario_3.pptx](seminario_3.pptx) |
 
 En la versión del navegador: flechas, espacio o clic para avanzar; **F** pantalla completa; **N** muestra las notas del orador; **Ctrl+P** la imprime a PDF.
 
